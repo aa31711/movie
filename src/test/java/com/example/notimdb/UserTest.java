@@ -80,4 +80,3 @@ class UserTest {
         verify(reviewRepository, times(1)).save(any(Review.class));
     }
 }
-
